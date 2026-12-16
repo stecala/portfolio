@@ -11,14 +11,6 @@ const { t } = useI18n()
         <span class="section-number" aria-hidden="true">01</span>
         <h2 class="section-title">{{ t('about.title') }}</h2>
       </div>
-      <img
-        src="/img/profile.webp"
-        :alt="t('about.photoAlt')"
-        width="900"
-        height="1200"
-        loading="lazy"
-        class="photo"
-      />
     </div>
     <div class="text">
       <p class="lead">{{ t('about.lead') }}</p>
@@ -42,15 +34,6 @@ const { t } = useI18n()
   margin-bottom: 28px;
 }
 
-.photo {
-  width: 100%;
-  max-width: 360px;
-  aspect-ratio: 3 / 4;
-  height: auto;
-  object-fit: cover;
-  filter: grayscale(0.15);
-}
-
 .text {
   display: flex;
   flex-direction: column;
@@ -70,10 +53,6 @@ const { t } = useI18n()
 @media (max-width: 800px) {
   .about {
     grid-template-columns: 1fr;
-  }
-
-  .photo {
-    max-width: 280px;
   }
 }
 </style>

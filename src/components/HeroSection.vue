@@ -7,6 +7,13 @@ const { t } = useI18n()
 <template>
   <section id="top" class="container hero">
     <div class="hero-title">
+      <img
+        src="/img/profile-square.webp"
+        :alt="t('about.photoAlt')"
+        width="480"
+        height="480"
+        class="portrait"
+      />
       <p class="label eyebrow">{{ t('hero.eyebrow') }}</p>
       <h1>
         <span class="greeting">{{ t('hero.greeting') }}</span>
@@ -37,6 +44,14 @@ const { t } = useI18n()
   display: flex;
   flex-direction: column;
   gap: 24px;
+}
+
+.portrait {
+  width: clamp(88px, 10vw, 120px);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 2px solid var(--ink);
 }
 
 .eyebrow {
