@@ -1,24 +1,28 @@
-# my-portfolio
+# Stefano Calarota — portfolio
 
-## Project setup
-```
+Personal site of Stefano Calarota, full stack web developer in Sion (VS).
+
+Built with **Vue 3**, **Vite** and **vue-i18n**. Available in French, English and Italian.
+
+## Development
+
+```bash
 npm install
+npm run dev       # local server with hot reload
+npm run build     # production build in dist/
+npm run preview   # serve the production build
 ```
 
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
+## Structure
 
-### Compiles and minifies for production
-```
-npm run build
-```
+- `src/components/` — one component per section (header, hero, about, skills, experience, contact)
+- `src/locales/` — all texts, one file per language (`fr.js`, `en.js`, `it.js`)
+- `src/data.js` — content that doesn't change with the language: tech names, jobs, links, e-mail
+- `src/i18n.js` — language detection (`?lang=`, last choice, browser language, then English)
+- `src/assets/main.css` — colors, fonts and shared styles
 
-### Lints and fixes files
-```
-npm run lint
-```
+To change a text, edit the same key in all three locale files.
 
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+## Deploy
+
+`netlify.toml` is ready: on Netlify, connect the repository and it builds with `npm run build` and publishes `dist/`.

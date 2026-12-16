@@ -1,11 +1,11 @@
-import Vue from 'vue'
+import { createApp } from 'vue'
+import '@fontsource-variable/inter'
+import '@fontsource/space-grotesk/500.css'
+import '@fontsource/space-grotesk/700.css'
+import './assets/main.css'
 import App from './App.vue'
-import ScrollAnimation from './directives/scrollanimation'
+import { i18n, applyLocale } from './i18n.js'
 
-Vue.directive('scrollanimation', ScrollAnimation)
+applyLocale(i18n.global.locale.value)
 
-Vue.config.productionTip = false
-
-new Vue({
-  render: h => h(App),
-}).$mount('#app')
+createApp(App).use(i18n).mount('#app')
