@@ -29,6 +29,16 @@ export const jobs = [
   },
 ]
 
+export const projects = [
+  {
+    key: 'photoPortfolio',
+    url: 'https://stefano-calarota-portfolio.netlify.app/',
+    image: '/img/projects/photo-portfolio.webp',
+    stack: ['Angular 21', 'TypeScript', 'SSR', 'Python', 'AVIF', 'Vitest', 'Netlify'],
+    highlights: 3,
+  },
+]
+
 export const socials = [
   { name: 'GitHub', url: 'https://github.com/stecala' },
   { name: 'LinkedIn', url: 'https://www.linkedin.com/in/stefano-calarota-64b623226/' },

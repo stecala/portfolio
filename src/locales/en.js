@@ -7,6 +7,7 @@ export default {
   nav: {
     about: 'About',
     skills: 'Skills',
+    projects: 'Projects',
     experience: 'Experience',
     contact: 'Contact',
     language: 'Language',
@@ -85,6 +86,19 @@ export default {
         p2: "This is where I first approached WordPress, before specializing in Angular. For the agency's long-standing and most prestigious clients I mainly worked with JavaScript and Ionic, optimizing their internal management software.",
         p3: "In line with the agency's collaborative approach, I worked closely with the graphic and photography teams, developing creative solutions for client-facing visual interfaces.",
         p4: 'Although most of the work was on site, I adopted agile practices, integrating individual tasks within the team and optimizing the sprints that structured the workflow.',
+      },
+    },
+  },
+  projects: {
+    title: 'Projects',
+    visit: 'Visit the site',
+    items: {
+      photoPortfolio: {
+        kind: 'Personal project · 2026',
+        title: 'Photography portfolio',
+        summary: 'A multilingual website for my nature and event photography, designed and built from scratch. I also take the photos.',
+        highlights: ['Angular 21 with server-side rendering: every page is prerendered in French, English and Italian, with localized URLs.', 'A Python pipeline turns my Lightroom exports into AVIF images in five sizes, reads EXIF data and captions, and strips GPS data before publishing.', 'Responsive image loading with blurred previews, a filterable gallery and a journal for field notes.'],
+        imageAlt: 'Home page of the photography portfolio: a flock of starlings in flight behind the title',
       },
     },
   },

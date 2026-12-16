@@ -7,6 +7,7 @@ export default {
   nav: {
     about: 'Chi sono',
     skills: 'Competenze',
+    projects: 'Progetti',
     experience: 'Esperienza',
     contact: 'Contatti',
     language: 'Lingua',
@@ -85,6 +86,19 @@ export default {
         p2: 'Qui mi sono avvicinato per la prima volta a WordPress, per poi specializzarmi in Angular. Per i clienti storici e più prestigiosi dell’agenzia ho lavorato soprattutto con JavaScript e Ionic, ottimizzando i loro gestionali interni.',
         p3: 'In linea con l’approccio collaborativo dell’agenzia, ho lavorato a stretto contatto con i team di grafica e fotografia, sviluppando soluzioni creative per le interfacce visive rivolte ai clienti.',
         p4: 'Anche se la maggior parte del lavoro si svolgeva in sede, ho adottato metodologie agile, integrando i singoli task nel team e ottimizzando gli sprint del progetto.',
+      },
+    },
+  },
+  projects: {
+    title: 'Progetti',
+    visit: 'Visita il sito',
+    items: {
+      photoPortfolio: {
+        kind: 'Progetto personale · 2026',
+        title: 'Portfolio fotografico',
+        summary: 'Un sito multilingue per la mia fotografia naturalistica e di eventi, progettato e sviluppato da zero. Le foto sono mie.',
+        highlights: ['Angular 21 con rendering lato server: ogni pagina è prerenderizzata in francese, inglese e italiano, con URL localizzati.', 'Una pipeline in Python trasforma gli export di Lightroom in immagini AVIF in cinque dimensioni, legge dati EXIF e didascalie e rimuove i dati GPS prima della pubblicazione.', 'Caricamento delle immagini adattivo con anteprime sfocate, una galleria filtrabile e un journal con note dal campo.'],
+        imageAlt: 'Home page del portfolio fotografico: uno stormo di storni in volo dietro il titolo',
       },
     },
   },

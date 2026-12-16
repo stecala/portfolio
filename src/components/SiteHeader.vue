@@ -8,6 +8,7 @@ const links = [
   { id: 'about', key: 'nav.about' },
   { id: 'skills', key: 'nav.skills' },
   { id: 'experience', key: 'nav.experience' },
+  { id: 'projects', key: 'nav.projects' },
   { id: 'contact', key: 'nav.contact' },
 ]
 </script>
@@ -81,6 +82,12 @@ const links = [
   padding-block: 10px;
 }
 
+@media (max-width: 760px) {
+  .nav a {
+    padding-block: 6px;
+  }
+}
+
 .langs {
   display: flex;
   border: 2px solid var(--ink);
@@ -115,11 +122,9 @@ const links = [
   .nav {
     order: 3;
     width: 100%;
-    overflow-x: auto;
-    gap: 16px;
-    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0 18px;
     font-size: 14px;
-    scrollbar-width: none;
   }
 }
 </style>

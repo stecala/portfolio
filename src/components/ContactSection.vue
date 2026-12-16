@@ -9,7 +9,7 @@ const year = new Date().getFullYear()
 <template>
   <footer id="contact" class="contact">
     <div class="container inner">
-      <span class="section-number" aria-hidden="true">04</span>
+      <span class="section-number" aria-hidden="true">05</span>
       <h2 class="title">{{ t('contact.title') }}</h2>
       <p class="text">{{ t('contact.text') }}</p>
       <div class="mail">
