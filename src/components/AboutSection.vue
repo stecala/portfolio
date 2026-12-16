@@ -48,7 +48,6 @@ const { t } = useI18n()
   height: auto;
   aspect-ratio: 1;
   object-fit: cover;
-  border: 2px solid var(--ink);
 }
 
 .text {
